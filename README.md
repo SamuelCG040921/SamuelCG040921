@@ -1,46 +1,45 @@
 <h1 align="center">Hi 👋, I'm Samuel Calderón Grajales</h1>
 
 <p align="center">
-  👨‍💻 Backend Developer | Clean Code Evangelist | SOLID and Architecture lover
+  👨‍💻 Full-Stack Developer, backend first | Node.js, TypeScript and NestJS | Software architecture lover
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🧠 I'm a bilingual **Backend Developer** with strong experience in:
-  - **Node.js**, **Express**, and **TypeScript**
-  - **MySQL** and **PostgreSQL**
-  - **PHP** and **Laravel**
+- 💼 Since August 2025 I've been a developer at [Wizybot](https://www.wizybot.com), an AI agent platform for e-commerce that serves and sells to customers on WhatsApp, Instagram and the web.
+- 🧠 I work mostly on the backend with **Node.js**, **TypeScript** and **NestJS**, and I usually build the **React** side of my features too.
+- 💡 I care about software architecture, design patterns and code that is still easy to change a year later.
+- 🌍 Bilingual: English (B2) 🇺🇸 & Spanish (Native) 🇨🇴
 
-- 💡 Passionate about:
-  - Software architecture and design patterns
-  - Writing maintainable and scalable code
-  - Clean code & SOLID principles
+---
 
-- 🔄 Currently learning:
-  - Docker, Kubernetes, and Terraform
+### 🏗️ What I work on at Wizybot
 
-- 🌍 Bilingual: English (B2) 🇺🇸 & Spanish (Native) 🇨🇴 
-- 🤝 I value teamwork, communication, and agile methodologies like SCRUM.
+The code is private, so here is the short version of what I help the team build:
+
+- **Conversational AI:** agents that answer customers and help them buy.
+- **Automations and campaigns:** abandoned cart recovery, payment confirmations, order follow-up and WhatsApp campaigns.
+- **Integrations:** e-commerce platforms (Shopify, VTEX, Tiendanube, WooCommerce) and messaging channels (WhatsApp, Instagram, Messenger, TikTok).
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,php,laravel,mysql,postgres,docker,kubernetes,terraform,git,vscode,linux,angular,java,html,css,javascript,flutter,github,tailwind,postman,jest" />
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,tailwind,vite,mysql,mongodb,redis,aws,docker,jest,git" alt="TypeScript, Node.js, NestJS, React, Tailwind CSS, Vite, MySQL, MongoDB, Redis, AWS, Docker, Jest and Git" />
 </p>
+
+- **AI:** LLM agents, tool calling and MCP
+- **Also worked with:** Express, PHP, Laravel, PostgreSQL, Angular, Java, Flutter
 
 ---
 
-### 📈 GitHub Stats
+### 📂 Public projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SamuelCG040921&show_icons=true&theme=radical" alt="Samuel's GitHub stats" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SamuelCG040921&theme=radical" alt="GitHub Streak" />
-</p>
+- [**Node Test Generator**](https://github.com/SamuelCG040921/Node-Test-Generator): a VS Code extension that uses AI models to write Jest tests for JavaScript and TypeScript files.
+- **ReciConect** ([backend](https://github.com/SamuelCG040921/ReciConect-BackEnd), [frontend](https://github.com/SamuelCG040921/ReciConect-FrontEnd)): a Software Engineering course project, with Laravel on the backend and TypeScript on the frontend.
 
 ---
 
@@ -48,5 +47,3 @@
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/samuel-calderón-grajales-105012206/)
 - 📧 Email: samuelcalderon986@gmail.com
-
----
