@@ -30,11 +30,19 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,tailwind,vite,mysql,mongodb,redis,aws,docker,jest,git" alt="TypeScript, Node.js, NestJS, React, Tailwind CSS, Vite, MySQL, MongoDB, Redis, AWS, Docker, Jest and Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,react,tailwind,vite,html,css,mysql,mongodb,redis,dynamodb,postgres,graphql,aws,docker,git,github,linux,jest,postman,php,laravel,angular,java,flutter&perline=10" alt="Icons of the technologies listed below" />
 </p>
 
-- **AI:** LLM agents, tool calling and MCP
-- **Also worked with:** Express, PHP, Laravel, PostgreSQL, Angular, Java, Flutter
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, SQL, PHP, Java |
+| **Backend** | Node.js, NestJS, Express, REST, GraphQL, WebSockets (Socket.IO), BullMQ, Swagger / OpenAPI |
+| **Databases** | MySQL, PostgreSQL, MongoDB, Redis, DynamoDB, TypeORM, Mongoose |
+| **AI** | LLM agents, tool calling, MCP, Claude Agent SDK, embeddings and vector search (Pinecone) |
+| **Frontend** | React, Tailwind CSS, Vite, React Router, React Flow, Chart.js, i18next |
+| **Cloud and DevOps** | AWS (ECS, Lambda, S3, CloudFront, CloudWatch), CloudFormation, Docker, Linux |
+| **Testing and tools** | Jest, Postman, Git, GitHub |
+| **Also worked with** | Laravel, Angular, Flutter |
 
 ---
 
