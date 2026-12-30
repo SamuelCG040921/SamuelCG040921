@@ -15,13 +15,15 @@
 
 ---
 
-### 🏗️ What I work on at Wizybot
+### ⚡ What I'm good at
 
-The code is private, so here is the short version of what I help the team build:
-
-- **Conversational AI:** agents that answer customers and help them buy.
-- **Automations and campaigns:** abandoned cart recovery, payment confirmations, order follow-up and WhatsApp campaigns.
-- **Integrations:** e-commerce platforms (Shopify, VTEX, Tiendanube, WooCommerce) and messaging channels (WhatsApp, Instagram, Messenger, TikTok).
+- 🤖 **AI agents that do real work:** they hold a conversation, call tools, follow business rules and hand over to a person when needed.
+- 🔄 **Automation engines:** event-driven flows with triggers, conditions, waits and actions that users set up without writing code.
+- 🔌 **Integrations:** e-commerce, messaging, social media and payment APIs, with webhooks, OAuth, retries and duplicate handling.
+- 📈 **Backends built for volume:** queues, background jobs, caching, concurrency control and fast queries on large tables.
+- 📊 **Metrics and dashboards:** from the event in the backend to the chart on the screen.
+- 🔐 **Security by design:** permissions, data isolation between customers, encryption and safe execution of user code.
+- 🧩 **Features from end to end:** data model, API, React interface and production support.
 
 ---
 
