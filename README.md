@@ -17,13 +17,13 @@
 
 ### ⚡ What I'm good at
 
-- 🤖 **AI agents that do real work:** they hold a conversation, call tools, follow business rules and hand over to a person when needed.
-- 🔄 **Automation engines:** event-driven flows with triggers, conditions, waits and actions that users set up without writing code.
-- 🔌 **Integrations:** e-commerce, messaging, social media and payment APIs, with webhooks, OAuth, retries and duplicate handling.
-- 📈 **Backends built for volume:** queues, background jobs, caching, concurrency control and fast queries on large tables.
-- 📊 **Metrics and dashboards:** from the event in the backend to the chart on the screen.
-- 🔐 **Security by design:** permissions, data isolation between customers, encryption and safe execution of user code.
-- 🧩 **Features from end to end:** data model, API, React interface and production support.
+- 🏛️ **Software architecture:** modular, maintainable systems built on SOLID principles and design patterns.
+- ⚙️ **Backend and APIs:** well-structured REST APIs, third-party integrations and real-time communication.
+- 🚀 **Performance and scalability:** event-driven systems, asynchronous processing, caching and query optimization.
+- 🗄️ **Databases:** data modeling and indexing, both SQL and NoSQL.
+- 🤖 **Applied AI:** bringing LLMs and agents into real products, beyond the demo.
+- 🔐 **Security:** authentication, authorization and data protection from the start.
+- 🧩 **End-to-end delivery:** from the data model to the React interface, and through to production.
 
 ---
 
